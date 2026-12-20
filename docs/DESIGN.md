@@ -1,4 +1,4 @@
-# EUCLID-SAGE: Benchmark design
+# SAGE-Suite: Benchmark design
 
 This document describes design and construction of the black-and-white (VIS) benchmarks. Script names refer to `scripts/`.
 
