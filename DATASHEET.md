@@ -1,9 +1,9 @@
-# Datasheet: EUCLID-SAGE black-and-white (VIS) benchmarks
+# Datasheet: SAGE-Suite black-and-white (VIS) benchmarks
 
 ## Motivation
 
 **Purpose.** To evaluate models for discovery of galaxy-scale strong gravitational lenses in real *Euclid* images. 
-EUCLID-SAGE provides evaluation benchmarks with expert-graded lens candidates and controlled non-lens populations.
+SAGE-Suite provides evaluation benchmarks with expert-graded lens candidates and controlled non-lens populations.
 
 **Gap addressed.** Lens discovery is often reported on non-lens samples that differ from the
 lenses in simple properties (brightness, galaxy type), so part of the reported model performance 
