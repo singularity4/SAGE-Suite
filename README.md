@@ -1,5 +1,9 @@
 # SAGE: A hybrid human-machine benchmark for strong gravitational lens discovery
 
+![SAGE](image2.png)
+
+*Examples of images from the 1k benchmarks.*
+
 SAGE is a benchmark suite for discovery of strong gravitational lenses in simulated and real *Euclid* images. 
 Each benchmark is a sample of images from the *Euclid* Quick Data Release 1 (Q1), labelled **lens (1)** 
 or **non-lens (0)**. The lenses are the expert-graded lens candidates of the Euclid Q1 Strong Lensing 
