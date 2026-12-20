@@ -133,9 +133,9 @@ lens candidates of the catalogue, and matched property distributions for S and D
 
 ## Citation
 
-If you use SAGE, please cite the Zenodo DOI of accompanying paper (in preparation):
+If you use SAGE, please cite the accompanying paper:
 
-> *SAGE: A Hybrid Human-Machine Benchmark for Strong Gravitational Lens Discovery.*
+> *SAGE: A Hybrid Human-Machine Benchmark for Strong Gravitational Lens Discovery.* DOI: [10.2139/ssrn.7617478](https://doi.org/10.2139/ssrn.7617478)
 
 and the sources of the data: the Euclid Q1 Strong Lensing Discovery Engine lens catalogue
 (Euclid Collaboration: Walmsley et al. 2026, A&A 711, A26) and the Euclid Q1 data release
