@@ -1,9 +1,9 @@
-# EUCLID-SAGE: A benchmark suite for strong gravitational lens discovery
+# SAGE: A hybrid human-machine benchmark for strong gravitational lens discovery
 
 ![EUCLID-SAGE](image.png)
 
-EUCLID-SAGE is a benchmark suite for discovery of strong gravitational lenses in real *Euclid* images. 
-Each benchmark is a set of image stamps from the *Euclid* Quick Data Release 1 (Q1), labelled **lens (1)** 
+SAGE is a benchmark suite for discovery of strong gravitational lenses in simulated and real *Euclid* images. 
+Each benchmark is a sample of images from the *Euclid* Quick Data Release 1 (Q1), labelled **lens (1)** 
 or **non-lens (0)**. The lenses are the expert-graded lens candidates of the Euclid Q1 Strong Lensing 
 Discovery Engine; the non-lenses are drawn from the official Euclid Q1 catalogues with three sampling rules.
 
@@ -131,9 +131,9 @@ lens candidates of the catalogue, and matched property distributions for S and D
 
 ## Citation
 
-If you use EUCLID-SAGE, please cite the Zenodo DOI of accompanying paper (in preparation):
+If you use SAGE, please cite the Zenodo DOI of accompanying paper (in preparation):
 
-> *EUCLID-SAGE: A Benchmark Suite and U-Net for Strong Gravitational Lens Discovery.*
+> *SAGE: A Hybrid Human-Machine Benchmark for Strong Gravitational Lens Discovery.*
 
 and the sources of the data: the Euclid Q1 Strong Lensing Discovery Engine lens catalogue
 (Euclid Collaboration: Walmsley et al. 2026, A&A 711, A26) and the Euclid Q1 data release
